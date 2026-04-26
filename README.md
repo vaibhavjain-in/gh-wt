@@ -376,4 +376,4 @@ Layered on top of the plain passthrough; future items are tracked as
 
 ## License
 
-TBD.
+[MIT](./LICENSE) © 2026 Vaibhav Jain
