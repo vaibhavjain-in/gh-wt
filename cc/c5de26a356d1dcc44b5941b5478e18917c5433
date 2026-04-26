@@ -1,0 +1,49 @@
+cmd/repair.go
+  22e55d90d6330985 1-30
+README.md
+  22e55d90d6330985 1-379
+cmd/lock.go
+  22e55d90d6330985 1-38
+cmd/args.go
+  22e55d90d6330985 1-71
+cmd/add.go
+  22e55d90d6330985 1-237
+cmd/list.go
+  22e55d90d6330985 1-64
+cmd/root.go
+  22e55d90d6330985 1-68
+cmd/unlock.go
+  22e55d90d6330985 1-25
+internal/ghpr/ghpr.go
+  22e55d90d6330985 1-83
+cmd/remove.go
+  22e55d90d6330985 1-41
+main.go
+  22e55d90d6330985 1-3,7,9,13-14
+cmd/prune.go
+  22e55d90d6330985 1-49
+internal/gitx/gitx.go
+  22e55d90d6330985 1-50
+cmd/move.go
+  22e55d90d6330985 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "ccc5de26a356d1dcc44b5941b5478e18917c5433",
+  "prompts": {
+    "22e55d90d6330985": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "17fa0aba-0dae-4efd-8311-c558ec242f3e",
+        "model": "claude-opus-4-7-thinking-max"
+      },
+      "human_author": "Vaibhav Jain",
+      "messages": [],
+      "total_additions": 1363,
+      "total_deletions": 201,
+      "accepted_lines": 1179,
+      "overriden_lines": 0
+    }
+  }
+}
