@@ -1,0 +1,28 @@
+README.md
+  22e55d90d6330985 379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "b208396393425d5dc89f4e3f373e92af9c96cdc3",
+  "prompts": {
+    "22e55d90d6330985": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "17fa0aba-0dae-4efd-8311-c558ec242f3e",
+        "model": "claude-opus-4-7-thinking-max"
+      },
+      "human_author": "Vaibhav Jain",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 6,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  },
+  "humans": {
+    "h_eaaf6b1e0e959d": {
+      "author": "Vaibhav Jain"
+    }
+  }
+}
